@@ -30,4 +30,4 @@ if __name__ == "__main__":
     os.makedirs('data', exist_ok=True)
     dataset = generate_dataset()
     dataset.to_csv('data/dataset.csv', index=False)
-    print("✅ Տվյալները հաջողությամբ պահպանվել են 'data/dataset.csv' ֆայլում")
+    print("Տվյալները հաջողությամբ պահպանվել են 'data/dataset.csv' ֆայլում")

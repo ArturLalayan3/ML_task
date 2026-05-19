@@ -46,9 +46,9 @@ def visualize_data():
     # 4. Պահպանում ենք որպես HTML ֆայլ
     os.makedirs('outputs', exist_ok=True)
     fig.write_html('outputs/scatter3d.html')
-    print("✅ Գրաֆիկը պատրաստ է: Բացեք 'outputs/scatter3d.html' ֆայլը ձեր բրաուզերով:")
+    print("Գրաֆիկը պատրաստ է: Բացեք 'outputs/scatter3d.html' ֆայլը ձեր բրաուզերով:")
     
-    # Ավտոմատ բացել բրաուզերը (ըստ ցանկության)
+   
     fig.show()
 
 if __name__ == "__main__":

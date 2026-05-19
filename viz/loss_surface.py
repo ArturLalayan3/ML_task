@@ -4,7 +4,6 @@ import pandas as pd
 import numpy as np
 import plotly.graph_objects as go
 
-# 1. Մոդելի սահմանում
 class SpiralNN(nn.Module):
     def __init__(self):
         super(SpiralNN, self).__init__()
@@ -39,7 +38,6 @@ for i, w1 in enumerate(w1_range):
             loss = criterion(outputs, y)
             Z[i, j] = loss.item()
 
-# 3. Վիզուալիզացիա
 fig = go.Figure(data=[go.Surface(z=Z, x=w1_range, y=w2_range, colorscale='Viridis')])
 fig.update_layout(
     title='3D Loss Surface (Optimization Landscape)',
